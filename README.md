@@ -17,10 +17,6 @@ Open each project folder for its files and project-specific instructions. The `S
 - Open the HTML dashboards in a modern desktop browser. The dataset-specific dashboard is designed for its matching dataset; the universal dashboard lets you upload other supported workbooks.
 - The universal HTML dashboard reads worksheet data from `.xlsm` files; it does **not** run Excel VBA macros.
 
-## Before publishing publicly
-
-Check that the workbook and dataset contain no private or restricted information. Review the VBA source before enabling macros. The dashboards are portfolio projects and should be tested with your intended files and Excel/browser versions before being described as production-ready.
-
 ## Dashboard Previews
 
 ### Manual Excel Dashboard
