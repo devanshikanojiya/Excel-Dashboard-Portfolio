@@ -1,0 +1,6 @@
+Portfolio contents:
+- Manual-Excel-Dashboard/ : manual Excel dashboard workbook
+- VBA-Macro-Dashboard/ : macro-enabled workbook and exported .bas module
+- AI-Powered-Dashboard/ : dataset-specific HTML dashboard
+- Universal-AI-Dashboard/ : universal HTML dashboard builder and preview image
+- Shared-Dataset/ : supplied dataset in CSV format
